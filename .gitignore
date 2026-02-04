@@ -1,0 +1,16 @@
+# Build outputs
+/deadframe
+
+# Media files
+*.webm
+*.mp4
+*.mov
+*.m4v
+*.wav
+
+# OS
+.DS_Store
+
+# Go
+*.test
+*.out

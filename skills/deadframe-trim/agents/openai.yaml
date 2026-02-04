@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deadframe Trim"
+  short_description: "deadframeの検出/圧縮パラメータ調整"
+  default_prompt: "Use $deadframe-trim to tune deadframe parameters and produce a trimmed output."
